@@ -1,9 +1,0 @@
-{
-  "version": 1,
-  "slug": "how-to-test-auth0-login",
-  "step": "pushed",
-  "completed_specs": ["auth0-rop-token-fetch", "playwright-auth0-inject"],
-  "pending_specs": [],
-  "created_at": "2026-06-19T00:00:00Z",
-  "updated_at": "2026-06-19T00:00:00Z"
-}

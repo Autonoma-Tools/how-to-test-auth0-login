@@ -62,3 +62,4 @@ Cargo.lock
 # ---- Playwright ----
 test-results/
 playwright-report/
+.checkpoint
