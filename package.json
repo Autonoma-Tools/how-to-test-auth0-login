@@ -1,0 +1,13 @@
+{
+  "name": "how-to-test-auth0-login",
+  "version": "0.1.0",
+  "description": "Companion code for the Auth0 E2E testing guide: a shell script to mint an access token via the Resource Owner Password grant and a Playwright fixture that fetches and injects the token before tests run.",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test",
+    "test:fetch-token": "bash fetch-token.sh"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
